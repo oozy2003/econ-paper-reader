@@ -1,0 +1,4 @@
+interface:
+  display_name: "Econ Paper Reader"
+  short_description: "把经管TOP论文转为中文深度精读笔记与计量设计解读"
+  default_prompt: "Use $econ-paper-reader to turn this economics or management paper into a rigorous Chinese Markdown reading note."
